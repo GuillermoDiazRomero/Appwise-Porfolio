@@ -1,0 +1,72 @@
+* {
+    border: 0;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --bg-base: #0c1231; 
+    --bg-skill: #353738;
+    --bg-skill-card: #0a1627;
+    --bg-project: #1b1e33;
+
+    --color-azul: rgb(165, 200, 255);
+    --color-rojo: rgb(255 179 178);
+    
+    --color-insignia: #9D00FF;
+    --color-insignia-brillo: #CC00FF;
+
+    --color-primario-op: #1e8fff3a;
+    --color-brillo-op: #64c0df;
+    
+    --color-letra: #e8e8ffef;
+    --color-letra-gris: #e8e8ffa8;
+    
+    --span-blue: #2563eb;
+}
+
+body {
+    background-color: var(--bg-base);
+    color: var(--color-letra);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+
+
+/* KEY FRAMES */
+
+@keyframes pulsoNeon {
+
+    0%,
+    100% {
+        box-shadow: 0 0 15px var(--color-azul),
+            0 0 35px var(--color-insignia-brillo);
+    }
+
+    50% {
+        box-shadow: 0 0 25px var(--color-insignia-brillo),
+            0 0 55px var(--color-insignia);
+    }
+}
+
+@keyframes rotarNeonFront {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes rotarNeonBack {
+    0% {
+        transform: rotate(360deg);
+    }
+
+    100% {
+        transform: rotate(0deg);
+    }
+}

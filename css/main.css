@@ -1,0 +1,129 @@
+/*          SECCION MAIN         */
+.content-main {
+    background-color: var(--bg-project);
+    padding: 3em;
+}
+
+.content-main h3 {
+    padding: 0.5em 1.5em 0.5em 2em;
+    text-align: center;
+    margin-bottom: 2.5em;
+    font-size: 1.5em;
+    letter-spacing: 10px;
+    color: var(--color-azul);
+    text-shadow: 0px 0px 3px var(--color-azul);
+}
+
+
+.project-section {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 80px;
+}
+
+.project-section::before {
+    content: '';
+    position: absolute;
+    width: 2px;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.247);
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.project-card {
+    position: relative;
+    width: 320px;
+    background-color: var(--bg-project);
+    padding: 2em;
+    border: 1px solid rgba(255, 255, 255, 0.068);
+    border-radius: 8px;
+    text-align: center;
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.project-card::before {
+    content: '';
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    top: -20%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+
+}
+
+.project-blue {
+    box-shadow: 0 0 5px var(--color-azul);
+}
+
+.project-red {
+    box-shadow: 0 0 5px var(--color-rojo);
+}
+
+.project-blue::before {
+    background: var(--color-azul);
+    box-shadow:
+        0 0 10px var(--color-azul),
+        0 0 20px var(--color-azul);
+}
+
+.project-red::before {
+    background: var(--color-rojo);
+    box-shadow:
+        0 0 10px var(--color-rojo),
+        0 0 20px var(--color-rojo);
+}
+
+.project-red:hover::before,
+.project-red:hover {
+    box-shadow: 0 0 15px var(--color-rojo),
+        0 0 35px var(--color-rojo);
+    cursor: pointer;
+}
+
+.project-blue:hover::before,
+.project-blue:hover {
+    box-shadow: 0 0 15px var(--color-azul),
+        0 0 35px var(--color-azul);
+    cursor: pointer;
+}
+
+.project-card .card-title {
+    font-size: 1.2em;
+}
+
+.project-red .card-title {
+    color: var(--color-rojo);
+}
+
+.project-blue .card-title {
+    color: var(--color-azul);
+}
+
+.project-card .card-year {
+    margin-top: 7px;
+    color: var(--color-letra-gris);
+}
+
+
+@media (max-width: 700px) {
+
+    .content-main h3 {
+        font-size: 1em;
+        letter-spacing: 5px;
+    }
+
+    .project-card{
+        width: 90%;
+    }
+}
+
+
+
+
+/*          FIN SECCION MAIN        */
